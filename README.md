@@ -15,7 +15,6 @@ exegol gives an unprivileged adb shell a uid 0 command channel on the running he
 
 - use only on a headset you own.
 - exegol does not wipe data. if you use quest3unlocker for a first bootloader unlock, that step wipes `metadata`, `userdata`, and `vision`. back up first.
-- an unlocked headset with `ro.secure=0`, `ro.debuggable=1`, and selinux permissive is not safe for daily use.
 - a failed run can panic and reboot the headset. reboot and try again.
 - the root payload writes `0` to `/sys/fs/selinux/enforce`.
 
