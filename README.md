@@ -5,9 +5,9 @@
 
 temp root for the meta quest 3 on build `53145330047400520`, kernel `5.10.252-g7372e2d97607`, android 14.
 
-i made it to unlock my own quest 3 on this build with [quest3unlocker](https://github.com/GoshaByte/Quest3Unlocker). quest3unlocker did not support build 474 yet, and its rpmb and keymaster unlock steps need root first. exegol is the temp root stage that fills that gap.
+i made it to unlock my own quest 3 on this build with [quest3unlocker](https://github.com/GoshaByte/Quest3Unlocker). its rpmb and keymaster unlock steps need root first, so exegol is the temp root stage that fills that gap.
 
-exegol gives an unprivileged adb shell a uid 0 command channel on the running headset. the root lasts until reboot. for bootloader unlock and persistent root, use the [quest3unlocker build-474 fork](https://github.com/callbacked/Quest3Unlocker).
+exegol gives an unprivileged adb shell a uid 0 command channel on the running headset. the root lasts until reboot. for bootloader unlock and persistent root, use [quest3unlocker](https://github.com/GoshaByte/Quest3Unlocker).
 
 <strong><ins>i tested it on my own quest 3 (<code>eureka</code>, slot <code>_b</code>), so ymmv.</ins></strong>
 
@@ -75,7 +75,7 @@ a good run writes `/data/local/tmp/q3rootproof` and `/data/local/tmp/exegol.log`
 
 ## quest3unlocker
 
-run the [quest3unlocker build-474 fork](https://github.com/callbacked/Quest3Unlocker) while exegol is active. it sets rpmb ovr0 to `0x1f`, patches `/system`, flashes `boot_b`, `vbmeta_b`, and `vbmeta_system_b`, and wipes `metadata`, `userdata`, and `vision`. after reboot, root comes from the patched `build.prop` and `init`.
+run [quest3unlocker](https://github.com/GoshaByte/Quest3Unlocker) while exegol is active. it sets rpmb ovr0 to `0x1f`, patches `/system`, flashes `boot_b`, `vbmeta_b`, and `vbmeta_system_b`, and wipes `metadata`, `userdata`, and `vision`. after reboot, root comes from the patched `build.prop` and `init`.
 
 ## troubleshooting
 
