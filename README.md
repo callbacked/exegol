@@ -11,6 +11,8 @@ exegol gives an unprivileged adb shell a uid 0 command channel on the running he
 
 <strong><ins>i tested it on my own quest 3 (<code>eureka</code>, slot <code>_b</code>), so ymmv.</ins></strong>
 
+i did all of this on a macbook. other platforms may need small adjustments.
+
 ## warnings
 
 - use only on a headset you own.
@@ -95,3 +97,15 @@ scripts/run_root.sh  device setup and launcher
 ## credit
 
 the upstream fix for the io_uring bug is [this commit](https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/?id=eb6ed6cb33d2d4163e1b190b660d37cb701c09f3). the rpmb unlock and boot fix come from [quest3unlocker](https://github.com/GoshaByte/Quest3Unlocker) and its upstream research.
+
+## agent prompt
+
+<details>
+<summary>copy this into your coding agent</summary>
+
+```text
+read this repo first, especially README.md: https://github.com/callbacked/exegol
+
+help me follow the documented instructions on my machine. check the requirements and prerequisites from the README, adapt the steps for my OS, then use the documented build and run commands. if something fails, read the error and the documented log before changing anything. follow the README steps and warnings, and ask me before doing anything outside them. if it succeeds, help me verify the result with the documented command and explain what is temporary. keep my device serial out of files and screenshots.
+```
+</details>
