@@ -1,5 +1,8 @@
 # exegol
 
+<img width="640" height="311" alt="image" src="https://github.com/user-attachments/assets/c2fc9843-8a91-4c83-92b4-a64a21d6f355" />
+
+
 temp root for the meta quest 3 on build `53145330047400520`, kernel `5.10.252-g7372e2d97607`, android 14.
 
 i made it to unlock my own quest 3 on this build with [quest3unlocker](https://github.com/GoshaByte/Quest3Unlocker). quest3unlocker did not support build 474 yet, and its rpmb and keymaster unlock steps need root first. exegol is the temp root stage that fills that gap.
